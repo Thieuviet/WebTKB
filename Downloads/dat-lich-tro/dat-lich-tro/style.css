@@ -1,0 +1,173 @@
+/* Phần body: Thiết lập font chữ, background nhẹ để đẹp hơn. */
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f4f9; 
+    margin: 0; 
+    padding: 0; 
+}
+
+/* Phần header: Căn giữa, thêm padding và shadow cho hiện đại. */
+header { 
+    text-align: center; 
+    padding: 20px; 
+    background-color: #ffffff; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+}
+
+/* Phần nav ul: Hiển thị menu ngang, thêm style cho link để đẹp (hover effect). */
+nav ul { 
+    list-style: none; 
+    display: flex; 
+    justify-content: center; 
+    padding: 0; 
+    background-color: #007bff; 
+    margin: 0; 
+}
+nav li { 
+    margin: 0 15px; 
+}
+nav a { 
+    color: white; 
+    text-decoration: none; 
+    padding: 10px 20px; 
+    display: block; 
+    transition: background-color 0.3s; 
+}
+nav a:hover { 
+    background-color: #0056b3; 
+}
+
+/* Phần nhà trọ: Sử dụng grid layout cho responsive, thêm shadow, border-radius. */
+#noidung { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 20px; 
+    padding: 20px; 
+}
+.nhatro { 
+    border: 1px solid #ddd; 
+    padding: 15px; 
+    background-color: white; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    border-radius: 8px; 
+}
+.nhatro h2 { 
+    color: #333; 
+    margin-bottom: 10px; 
+}
+.nhatro button { 
+    background-color: #28a745; 
+    color: white; 
+    border: none; 
+    padding: 8px 16px; 
+    margin: 5px; 
+    cursor: pointer; 
+    border-radius: 4px; 
+    transition: background-color 0.3s; 
+}
+.nhatro button:hover { 
+    background-color: #218838; 
+}
+
+/* Phần slider: Ẩn tất cả ảnh trừ cái đầu, thêm transition cho mượt. */
+.slider { 
+    position: relative; 
+    height: 200px; 
+    overflow: hidden; 
+}
+.slider img { 
+    display: none; 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    border-radius: 4px; 
+    transition: opacity 0.5s; 
+}
+.slider img:first-child { 
+    display: block; 
+}
+
+/* Phần modal: Popup ẩn, fixed position, thêm animation fade-in. */
+.modal { 
+    display: none; 
+    position: fixed; 
+    z-index: 1; 
+    left: 0; 
+    top: 0; 
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0,0,0,0.5); 
+    animation: fadeIn 0.3s; 
+}
+@keyframes fadeIn { 
+    from {opacity: 0;} 
+    to {opacity: 1;} 
+}
+.modal-content { 
+    background-color: #fff; 
+    margin: 15% auto; 
+    padding: 20px; 
+    border: 1px solid #888; 
+    width: 80%; 
+    max-width: 500px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+}
+.modal-content label { 
+    display: block; 
+    margin-top: 10px; 
+    color: #555; 
+}
+.modal-content input, select { 
+    width: 100%; 
+    padding: 8px; 
+    margin-top: 5px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
+.modal-content button { 
+    background-color: #007bff; 
+    color: white; 
+    border: none; 
+    padding: 10px; 
+    margin-top: 10px; 
+    cursor: pointer; 
+    border-radius: 4px; 
+    width: 100%; 
+}
+.modal-content button:hover { 
+    background-color: #0056b3; 
+}
+
+/* Phần close: Nút đóng popup, thêm hover. */
+.close { 
+    color: #aaa; 
+    float: right; 
+    font-size: 28px; 
+    font-weight: bold; 
+}
+.close:hover { 
+    color: black; 
+    cursor: pointer; 
+}
+
+/* Phần footer: Căn giữa, thêm background. */
+footer { 
+    text-align: center; 
+    padding: 20px; 
+    background-color: #ffffff; 
+    box-shadow: 0 -2px 4px rgba(0,0,0,0.1); 
+    margin-top: 20px; 
+}
+footer button { 
+    background-color: #ffc107; 
+    color: #333; 
+    border: none; 
+    padding: 10px 20px; 
+    cursor: pointer; 
+    border-radius: 4px; 
+    transition: background-color 0.3s; 
+}
+footer button:hover { 
+    background-color: #e0a800; 
+}
